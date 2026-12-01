@@ -1,0 +1,2 @@
+# Apache: keep directory listing off and hide server details
+Options -Indexes
